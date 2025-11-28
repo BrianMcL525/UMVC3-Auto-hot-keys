@@ -46,6 +46,15 @@ F3:: {
     DanteUnscale()
 }
 
+F4:: {
+    Restart()
+    Sleep Frames(60)    ; wait for you to prepare
+
+    Press2("l", "m")
+    Sleep Frames(20)
+
+    VergilUnscale()
+}
 ;restart
 `:: {
     ToolTip("Restarting script...")

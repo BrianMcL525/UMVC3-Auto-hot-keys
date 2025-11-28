@@ -95,3 +95,22 @@ DanteUnscale() {
     Press("h")
     QuickWork("p1", "h")
 }
+
+VergilUnscale() {
+    QuickWorkBolo(true, "p1", "p2", "left", "right", false)
+
+    Sleep Frames(70) ; 62 lowest , 77 highetst for bhb 67 works
+    Katanarama("p1", "h", "h")
+
+    ; teleport taunt + assist, bolo
+    Sleep Frames(17)
+    Teleport("p2", "m")
+    Sleep Frames(30)
+    Press2("0", "2")
+    Sleep Frames(5)
+    Bolo("p1", 4)
+
+    ; unscale follow up combo
+    Sleep Frames(51) ; 51 works with 57 and 2
+    QuickWork("p1", "h")
+}
