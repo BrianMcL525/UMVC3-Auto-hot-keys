@@ -15,9 +15,18 @@ SetKeyDelay 20, 20
 #Include "../../Helper_Functions/core.ahk"
 #Include combos.ahk
 
-; F1 = Doom Unscale
-F1:: {
 
+; F1 = BNB
+F1:: {
+    Restart()
+    Sleep Frames(60)    ; wait for you to prepare
+
+    Press2("l", "m")
+    Sleep Frames(20)
+
+    BnB()
+}
+F2:: {
     Restart()
     Sleep Frames(60)    ; wait for you to prepare
 
@@ -27,7 +36,18 @@ F1:: {
     DoomUnscale()
 }
 
-F2:: {
+F3:: {
+    Restart()
+    Sleep Frames(60)    ; wait for you to prepare
+
+    Press2("l", "m")
+    Sleep Frames(20)
+
+    DanteUnscale()
+}
+
+;restart
+`:: {
     ToolTip("Restarting script...")
     Sleep 500
     Reload
